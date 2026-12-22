@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Textile Machinery | Kim Textile Machinery{% endblock %}
+{% block content %}
+<section class="container page-section">
+  <span class="eyebrow">OUR PRODUCTS</span><h1>Textile Machinery</h1>
+  <p class="lead">Explore textile machinery options for your production requirements.</p>
+  <div class="row g-4 mt-2">
+    <div class="col-md-4"><div class="info-card h-100"><h3>Spinning Machinery</h3><p>Add approved product details, specifications, and images here.</p></div></div>
+    <div class="col-md-4"><div class="info-card h-100"><h3>Weaving Machinery</h3><p>Add approved product details, specifications, and images here.</p></div></div>
+    <div class="col-md-4"><div class="info-card h-100"><h3>Processing Machinery</h3><p>Add approved product details, specifications, and images here.</p></div></div>
+  </div>
+  <a class="btn btn-warning mt-4" href="{% url 'enquiry' %}">Enquire About Textile Machinery</a>
+</section>
+{% endblock %}

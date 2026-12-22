@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Contact | Kim Textile Machinery{% endblock %}
+{% block content %}
+<section class="container page-section">
+  <span class="eyebrow">GET IN TOUCH</span><h1>Contact Us</h1>
+  <p class="lead">Contact our team for product information and purchasing requirements.</p>
+  <div class="info-card">
+    <p><strong>Company:</strong> Kim Textile Machinery</p>
+    <p><strong>Address:</strong> Add approved business address</p>
+    <p><strong>Phone:</strong> Add approved business phone number</p>
+    <p><strong>Email:</strong> Add approved company email address</p>
+    <a class="btn btn-warning" href="{% url 'enquiry' %}">Send an Enquiry</a>
+  </div>
+  <p class="text-muted mt-3">Replace the sample contact fields with verified company details before publishing.</p>
+</section>
+{% endblock %}

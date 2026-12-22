@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}Home | Kim Textile Machinery{% endblock %}
+{% block content %}
+<section class="hero-section">
+  <div class="container py-5">
+    <div class="row align-items-center min-vh-50">
+      <div class="col-lg-8">
+        <span class="eyebrow">TEXTILE & INDUSTRIAL SOLUTIONS</span>
+        <h1 class="display-4 fw-bold mt-3">Machinery that moves your business forward.</h1>
+        <p class="lead mt-3">Explore textile machinery and industrial equipment for your business requirements.</p>
+        <a class="btn btn-warning btn-lg me-2" href="{% url 'textile_machinery' %}">Explore Machinery</a>
+        <a class="btn btn-outline-light btn-lg mt-2 mt-sm-0" href="{% url 'enquiry' %}">Request an Enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container py-5">
+  <div class="text-center mb-4">
+    <span class="eyebrow">WHAT WE OFFER</span>
+    <h2>Our Business Areas</h2>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-6"><div class="info-card h-100"><h3>Textile Machinery</h3><p>Browse machinery solutions for textile production and processing.</p><a href="{% url 'textile_machinery' %}">Explore textile machinery →</a></div></div>
+    <div class="col-md-6"><div class="info-card h-100"><h3>Industrial Equipment</h3><p>Discover equipment for a range of industrial applications.</p><a href="{% url 'industrial_equipment' %}">Explore industrial equipment →</a></div></div>
+  </div>
+</section>
+<section class="cta-section py-5">
+  <div class="container text-center"><h2>Have a machinery requirement?</h2><p>Tell us what you are looking for and our team can follow up.</p><a class="btn btn-dark" href="{% url 'enquiry' %}">Submit Your Requirement</a></div>
+</section>
+{% endblock %}
